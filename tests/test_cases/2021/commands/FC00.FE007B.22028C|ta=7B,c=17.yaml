@@ -6,6 +6,11 @@ test_cases:
     SKODA_SOC_V2: 4.24348
   response: 17FE007B0462028C18
 - expected_values:
+    SKODA_SOC: 30
+    SKODA_SOC_DISP: 26.86087
+    SKODA_SOC_V2: 26.86087
+  response: 17FE007B0462028C4B
+- expected_values:
     SKODA_SOC: 44
     SKODA_SOC_DISP: 42.38261
     SKODA_SOC_V2: 42.38261
