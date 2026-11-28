@@ -10,6 +10,9 @@ test_cases:
     SKODA_OBC_V_PROX_A: 1952
   response: 7AE0562152507A0
 - expected_values:
+    SKODA_OBC_V_PROX_A: 3884
+  response: 7AE056215250F2C
+- expected_values:
     SKODA_OBC_V_PROX_A: 4662
   response: 7AE056215251236
 - expected_values:

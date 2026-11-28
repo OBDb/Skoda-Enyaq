@@ -4,5 +4,8 @@ test_cases:
     SKODA_STEER_ANGLE_V2: 0.9
   response: 17FE0076056203460009
 - expected_values:
+    SKODA_STEER_ANGLE_V2: 11.8
+  response: 17FE0076056203460076
+- expected_values:
     SKODA_STEER_ANGLE_V2: 421.3
   response: 17FE0076056203461075

@@ -40,3 +40,8 @@ test_cases:
   response: |-
     7AE1008621DDA8E0352
     7AE2103FACCCCCCCCCC
+- expected_values:
+    SKODA_OBC_T_A: 30
+  response: |-
+    7AE1008621DDA8E0352
+    7AE210400CCCCCCCCCC

@@ -6,9 +6,9 @@ test_cases:
   response: 7AE05621DA70CAE
 - expected_values:
     SKODA_CHG_OUT_V: 13
-    SKODA_OBC_HIGH_V_OUTPUT: 353.2
-  response: 7AE05621DA70DCC
+    SKODA_OBC_HIGH_V_OUTPUT: 357.9
+  response: 7AE05621DA70DFB
 - expected_values:
     SKODA_CHG_OUT_V: 14
-    SKODA_OBC_HIGH_V_OUTPUT: 362.7
-  response: 7AE05621DA70E2B
+    SKODA_OBC_HIGH_V_OUTPUT: 358.4
+  response: 7AE05621DA70E00
