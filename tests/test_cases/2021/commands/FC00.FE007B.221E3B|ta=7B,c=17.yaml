@@ -1,20 +1,20 @@
 command_id: FC00.FE007B.221E3B|ta=7B,c=17
 test_cases:
 - expected_values:
-    SKODA_DC_BATTERY_V: 368
+    ENYAQ_DC_BATTERY_V: 368
   response: 17FE007B05621E3B05C0
 - expected_values:
-    SKODA_DC_BATTERY_V: 368.25
+    ENYAQ_DC_BATTERY_V: 368.25
   response: 17FE007B05621E3B05C1
 - expected_values:
-    SKODA_DC_BATTERY_V: 368.5
+    ENYAQ_DC_BATTERY_V: 368.5
   response: 17FE007B05621E3B05C2
 - expected_values:
-    SKODA_DC_BATTERY_V: 368.75
+    ENYAQ_DC_BATTERY_V: 368.75
   response: 17FE007B05621E3B05C3
 - expected_values:
-    SKODA_DC_BATTERY_V: 373.25
+    ENYAQ_DC_BATTERY_V: 373.25
   response: 17FE007B05621E3B05D5
 - expected_values:
-    SKODA_DC_BATTERY_V: 378.75
+    ENYAQ_DC_BATTERY_V: 378.75
   response: 17FE007B05621E3B05EB

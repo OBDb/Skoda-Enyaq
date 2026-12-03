@@ -1,17 +1,17 @@
 command_id: FC00.FE0076.22035E|ta=76,c=17
 test_cases:
 - expected_values:
-    SKODA_HVBAT_I_ENG: 28.6
+    ENYAQ_HVBAT_I_ENG: 28.6
   response: 17FE00760562035E011E
 - expected_values:
-    SKODA_HVBAT_I_ENG: 52.1
+    ENYAQ_HVBAT_I_ENG: 52.1
   response: 17FE00760562035E0209
 - expected_values:
-    SKODA_HVBAT_I_ENG: -75.1
+    ENYAQ_HVBAT_I_ENG: -75.1
   response: 17FE00760562035EFD11
 - expected_values:
-    SKODA_HVBAT_I_ENG: -4.3
+    ENYAQ_HVBAT_I_ENG: -4.3
   response: 17FE00760562035EFFD5
 - expected_values:
-    SKODA_HVBAT_I_ENG: -3.9
+    ENYAQ_HVBAT_I_ENG: -3.9
   response: 17FE00760562035EFFD9
