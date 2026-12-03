@@ -1,17 +1,17 @@
 command_id: FC00.FE0076.220364|ta=76,c=17
 test_cases:
 - expected_values:
-    SKODA_HVAUX_PWR: 0.3
+    ENYAQ_HVAUX_PWR: 0.3
   response: 17FE0076056203640003
 - expected_values:
-    SKODA_HVAUX_PWR: 1.2
+    ENYAQ_HVAUX_PWR: 1.2
   response: 17FE007605620364000C
 - expected_values:
-    SKODA_HVAUX_PWR: 1.4
+    ENYAQ_HVAUX_PWR: 1.4
   response: 17FE007605620364000E
 - expected_values:
-    SKODA_HVAUX_PWR: 1.6
+    ENYAQ_HVAUX_PWR: 1.6
   response: 17FE0076056203640010
 - expected_values:
-    SKODA_HVAUX_PWR: 2.3
+    ENYAQ_HVAUX_PWR: 2.3
   response: 17FE0076056203640017

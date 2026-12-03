@@ -1,0 +1,11 @@
+command_id: 744.7AE.221DA7|fc=1
+test_cases:
+- expected_values:
+    ENYAQ_OBC_HIGH_V_OUTPUT: 324.6
+  response: 7AE05621DA70CAE
+- expected_values:
+    ENYAQ_OBC_HIGH_V_OUTPUT: 357.9
+  response: 7AE05621DA70DFB
+- expected_values:
+    ENYAQ_OBC_HIGH_V_OUTPUT: 358.4
+  response: 7AE05621DA70E00

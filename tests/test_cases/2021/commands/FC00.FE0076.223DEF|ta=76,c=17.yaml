@@ -1,18 +1,14 @@
 command_id: FC00.FE0076.223DEF|ta=76,c=17
 test_cases:
 - expected_values:
-    SKODA_SOC_FC00: 6
-    SKODA_SOC_V3: 6
+    ENYAQ_SOC: 6
   response: 17FE007605623DEF0258
 - expected_values:
-    SKODA_SOC_FC00: 43.5
-    SKODA_SOC_V3: 43.5
+    ENYAQ_SOC: 43.5
   response: 17FE007605623DEF10FE
 - expected_values:
-    SKODA_SOC_FC00: 64
-    SKODA_SOC_V3: 64
+    ENYAQ_SOC: 64
   response: 17FE007605623DEF1900
 - expected_values:
-    SKODA_SOC_FC00: 95
-    SKODA_SOC_V3: 95
+    ENYAQ_SOC: 95
   response: 17FE007605623DEF251C

@@ -1,14 +1,14 @@
 command_id: FC00.FE007B.221E1B|ta=7B,c=17
 test_cases:
 - expected_values:
-    SKODA_HVBAT_I_LIM_CHG: 169.8
+    ENYAQ_HVBAT_I_LIM_CHG: 169.8
   response: 17FE007B05621E1B0351
 - expected_values:
-    SKODA_HVBAT_I_LIM_CHG: 204.2
+    ENYAQ_HVBAT_I_LIM_CHG: 204.2
   response: 17FE007B05621E1B03FD
 - expected_values:
-    SKODA_HVBAT_I_LIM_CHG: 205.2
+    ENYAQ_HVBAT_I_LIM_CHG: 205.2
   response: 17FE007B05621E1B0402
 - expected_values:
-    SKODA_HVBAT_I_LIM_CHG: 388.6
+    ENYAQ_HVBAT_I_LIM_CHG: 388.6
   response: 17FE007B05621E1B0797
