@@ -10,8 +10,8 @@ test_cases:
     ENYAQ_ENG_ODO: 61696
   response: 17FE00760662295A00F100
 - expected_values:
-    ENYAQ_ENG_ODO: 63744
-  response: 17FE00760662295A00F900
+    ENYAQ_ENG_ODO: 64256
+  response: 17FE00760662295A00FB00
 - expected_values:
     ENYAQ_ENG_ODO: null
   response: 17FE00760662295AFFFFFF
