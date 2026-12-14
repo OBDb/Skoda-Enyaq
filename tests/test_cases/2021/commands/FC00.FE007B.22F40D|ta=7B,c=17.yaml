@@ -4,8 +4,8 @@ test_cases:
     ENYAQ_VSS: 0
   response: 17FE007B0462F40D00
 - expected_values:
-    ENYAQ_VSS: 126
-  response: 17FE007B0462F40D7E
+    ENYAQ_VSS: 128
+  response: 17FE007B0462F40D80
 - expected_values:
     ENYAQ_VSS: null
   response: 17FE007B0462F40DFF
