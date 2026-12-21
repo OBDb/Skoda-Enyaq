@@ -7,6 +7,9 @@ test_cases:
     ENYAQ_SOC_DISP: 26.86087
   response: 17FE007B0462028C4B
 - expected_values:
+    ENYAQ_SOC_DISP: 37.94783
+  response: 17FE007B0462028C64
+- expected_values:
     ENYAQ_SOC_DISP: 42.38261
   response: 17FE007B0462028C6E
 - expected_values:
