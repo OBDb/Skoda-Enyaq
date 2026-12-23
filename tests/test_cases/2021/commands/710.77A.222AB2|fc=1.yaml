@@ -1,8 +1,8 @@
 command_id: 710.77A.222AB2|fc=1
 test_cases:
 - expected_values:
-    ENYAQ_HVBAT_CAP: 72.9
-  response: 77A07622AB205B20400
+    ENYAQ_HVBAT_CAP: 72.8
+  response: 77A07622AB205B00400
 - expected_values:
     ENYAQ_HVBAT_CAP: 74
   response: 77A07622AB205C80401
