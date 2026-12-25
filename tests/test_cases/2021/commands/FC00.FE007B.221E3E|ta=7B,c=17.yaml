@@ -7,8 +7,8 @@ test_cases:
     ENYAQ_HVBAT_I_DC_2: -207.21
   response: 17FE007B07621E3E0001F8FF
 - expected_values:
-    ENYAQ_HVBAT_I_DC_2: -194.26
-  response: 17FE007B07621E3E0001FE0E
+    ENYAQ_HVBAT_I_DC_2: -190.81
+  response: 17FE007B07621E3E0001FF67
 - expected_values:
     ENYAQ_HVBAT_I_DC_2: -189.08
   response: 17FE007B07621E3E00020014
