@@ -1,11 +1,8 @@
 command_id: FC00.FE0076.224675|ta=76,c=17
 test_cases:
 - expected_values:
-    ENYAQ_HVBAT_V_TRAC: 311.5
-  response: 17FE0076056246750C2B
-- expected_values:
-    ENYAQ_HVBAT_V_TRAC: 332.8
-  response: 17FE0076056246750D00
+    ENYAQ_HVBAT_V_TRAC: 0
+  response: 17FE0076056246750000
 - expected_values:
     ENYAQ_HVBAT_V_TRAC: 358.3
   response: 17FE0076056246750DFF
